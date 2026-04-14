@@ -13,7 +13,7 @@ readme = "README.md"
 ratatui = "0.27"
 crossterm = "0.27"
 clap = { version = "4.5", features = ["derive"] }
-rand = "0.8"
+rand = "0.9"
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 anyhow = "1.0"
 
